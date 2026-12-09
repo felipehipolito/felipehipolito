@@ -1,106 +1,62 @@
 
-<h1 align="center">Felipe Hipolito</h1>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=3C93FA&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Felipe+Hipolito;Desenvolvedor+em+formação;Técnico+em+Desenvolvimento+de+Sistemas" alt="Typing SVG" /></a>
 
-<h3 align="center">Desenvolvedor em formação | Técnico em Desenvolvimento de Sistemas</h3>
+<img align="right" width="250" src="https://github-readme-stats.vercel.app/api?username=felipehipolito&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/felipe-hipolito-diniz/">LinkedIn</a> •
-  <a href="https://www.instagram.com/felipe.h03/">Instagram</a>
-</p>
+Sou estudante de Técnico em Desenvolvimento de Sistemas no SENAI, interessado em desenvolvimento web e programação. Tenho desenvolvido projetos utilizando Python, Flask, SQLite, HTML e CSS, buscando colocar em prática os conhecimentos adquiridos durante minha formação e evoluir constantemente como desenvolvedor. Estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
 
 ---
 
-## Sobre mim
+### 🛠️ Tech Stack
 
-Sou estudante de Técnico em Desenvolvimento de Sistemas no SENAI, interessado em desenvolvimento web e programação. Tenho desenvolvido projetos utilizando tecnologias como Python, Flask, SQLite, HTML e CSS, buscando colocar em prática os conhecimentos adquiridos durante minha formação e evoluir constantemente como desenvolvedor.
+**Front-end**
 
----
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
 
-## Tecnologias
+**Back-end & Banco de Dados**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white" alt="Flask"/>
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+
+**Ferramentas**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
 
 ---
 
-## Projetos
+### 🚀 Projetos
 
-### Portfolio
+**Portfolio**
 
 Meu portfólio pessoal para apresentar meus projetos.
 
-<p>
-  <a href="https://portfolio-smt8.onrender.com">
-    <img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/>
-  </a>
-  <a href="COLOCAR_REPOSITORIO_PORTFOLIO">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/>
-  </a>
-</p>
+<a href="https://portfolio-smt8.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="COLOCAR_REPOSITORIO_PORTFOLIO"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
 
-### Jornada Viagens
+**Jornada Viagens**
 
 Site desenvolvido com temática de viagens.
 
-<p>
-  <a href="https://jornada-viagens-8fda.onrender.com">
-    <img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/>
-  </a>
-  <a href="COLOCAR_REPOSITORIO_JORNADA_VIAGENS">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/>
-  </a>
-</p>
+<a href="https://jornada-viagens-8fda.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="COLOCAR_REPOSITORIO_JORNADA_VIAGENS"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
 
-### Hollow Knight
+**Hollow Knight**
 
 Site inspirado no universo do jogo Hollow Knight.
 
-<p>
-  <a href="https://hollowknight.onrender.com">
-    <img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/>
-  </a>
-  <a href="COLOCAR_REPOSITORIO_HOLLOW_KNIGHT">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/>
-  </a>
-</p>
+<a href="https://hollowknight.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="COLOCAR_REPOSITORIO_HOLLOW_KNIGHT"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
 
-### Aerogames
+**Aerogames**
 
 Loja virtual de jogos desenvolvida utilizando Flask e SQLite.
 
-<p>
-  <a href="https://aerogames.onrender.com">
-    <img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/>
-  </a>
-  <a href="COLOCAR_REPOSITORIO_AEROGAMES">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/>
-  </a>
-</p>
+<a href="https://aerogames.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="COLOCAR_REPOSITORIO_AEROGAMES"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
 
-### Clínica Veterinária
+**Clínica Veterinária**
 
 Sistema web para gerenciamento de tutores, pets e agendamentos.
 
-<p>
-  <a href="https://site-clinica-vd8y.onrender.com">
-    <img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/>
-  </a>
-  <a href="https://github.com/felipehipolito/projeto-clinica">
-    <img src="https://img.shields.io/badge/GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/>
-  </a>
-</p>
+<a href="https://site-clinica-vd8y.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/projeto-clinica"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
 
 ---
 
-<p align="center">
-  <a href="https://github.com/felipehipolito">
-    <img src="https://img.shields.io/badge/Meu%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Meu GitHub"/>
-  </a>
-</p>
+### 📫 Contato
+
+<a href="https://www.linkedin.com/in/felipe-hipolito-diniz/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://www.instagram.com/felipe.h03/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
