@@ -1,9 +1,11 @@
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=3C93FA&center=true&vCenter=true&width=900&lines=Desenvolvedor+em+formação+%7C+Técnico+em+Desenvolvimento+de+Sistemas" alt="Typing SVG" /></a>
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=3C93FA&center=true&vCenter=true&width=600&height=100&lines=Desenvolvedor+em+formação+;Técnico+em+Desenvolvimento+de+Sistemas" alt="Typing SVG" />
+  </a>
+</p>
 
-<img align="right" width="250" src="https://github-readme-stats.vercel.app/api?username=felipehipolito&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
-
-Sou estudante de Técnico em Desenvolvimento de Sistemas no SENAI, interessado em desenvolvimento web e programação. Tenho desenvolvido projetos utilizando Python, Flask, SQLite, HTML e CSS, buscando colocar em prática os conhecimentos adquiridos durante minha formação e evoluir constantemente como desenvolvedor. Estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades.
+Sou estudante de Técnico em Desenvolvimento de Sistemas no SENAI, interessado em desenvolvimento web e programação. Tenho desenvolvido projetos utilizando Python, Flask, SQLite, HTML e CSS, buscando colocar em prática os conhecimentos adquiridos durante minha formação e evoluir constantemente como desenvolvedor.
 
 ---
 
@@ -27,33 +29,23 @@ Sou estudante de Técnico em Desenvolvimento de Sistemas no SENAI, interessado e
 
 **Portfolio**
 
-Meu portfólio pessoal para apresentar meus projetos.
-
-<a href="https://portfolio-smt8.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/portfolio"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
+<a href="https://portfolio-smt8.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/portfolio"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório"/></a>
 
 **Jornada Viagens**
 
-Site desenvolvido com temática de viagens.
-
-<a href="https://jornada-viagens-8fda.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/jornada-viagens"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
+<a href="https://jornada-viagens-8fda.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/jornada-viagens"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório"/></a>
 
 **Hollow Knight**
 
-Site inspirado no universo do jogo Hollow Knight.
-
-<a href="https://hollowknight.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/rpg-guilda"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
+<a href="https://hollowknight.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/rpg-guilda"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório"/></a>
 
 **Aerogames**
 
-Loja virtual de jogos desenvolvida utilizando Flask e SQLite.
-
-<a href="https://aerogames.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/aerogames"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
+<a href="https://aerogames.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/aerogames"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório"/></a>
 
 **Clínica Veterinária**
 
-Sistema web para gerenciamento de tutores, pets e agendamentos.
-
-<a href="https://site-clinica-vd8y.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/projeto-clinica"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório GitHub"/></a>
+<a href="https://site-clinica-vd8y.onrender.com"><img src="https://img.shields.io/badge/Acessar%20Site-3C93FA?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Acessar site"/></a> <a href="https://github.com/felipehipolito/projeto-clinica"><img src="https://img.shields.io/badge/Repositório-24292F?style=for-the-badge&logo=github&logoColor=white" alt="Repositório"/></a>
 
 ---
 
