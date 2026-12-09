@@ -1,5 +1,5 @@
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=3C93FA&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Felipe+Hipolito;Desenvolvedor+em+formação;Técnico+em+Desenvolvimento+de+Sistemas" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&pause=1000&color=3C93FA&center=true&vCenter=true&width=600&lines=Desenvolvedor+em+formação;Técnico+em+Desenvolvimento+de+Sistemas;Python+%7C+Flask+%7C+SQLite" alt="Typing SVG" /></a>
 
 <img align="right" width="250" src="https://github-readme-stats.vercel.app/api?username=felipehipolito&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
 
