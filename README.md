@@ -7,6 +7,8 @@
 
 Sou estudante de Técnico em Desenvolvimento de Sistemas no SENAI, interessado em desenvolvimento web e programação. Tenho desenvolvido projetos utilizando Python, Flask, SQLite, HTML e CSS, buscando colocar em prática os conhecimentos adquiridos durante minha formação e evoluir constantemente como desenvolvedor.
 
+"Quem teme ser vencido tem a certeza da derrota."
+
 ---
 
 ### 🛠️ Tech Stack
